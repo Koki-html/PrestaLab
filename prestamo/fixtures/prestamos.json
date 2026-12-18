@@ -1,0 +1,22 @@
+[
+    {
+        "model": "prestamo.prestamo",
+        "pk": 1,
+        "fields": {
+            "id_equipo": 1,
+            "id_usuario": 1,
+            "fecha_prestamo": "2026-12-15T10:00:00Z",
+            "fecha_devolucion": null
+        }
+    },
+    {
+        "model": "prestamo.prestamo",
+        "pk": 2,
+        "fields": {
+            "id_equipo": 2,
+            "id_usuario": 2,
+            "fecha_prestamo": "2026-12-14T09:30:00Z",
+            "fecha_devolucion": "2026-12-14T13:30:00Z"
+        }
+    }
+]

@@ -1,0 +1,57 @@
+[
+    {
+        "model": "equipo.equipo",
+        "pk": 1,
+        "fields": {
+            "codigo": "EQ001",
+            "nombre": "Notebook HP",
+            "id_categoria": 1,
+            "descripcion": "Notebook para actividades académicas",
+            "estado": true
+        }
+    },
+    {
+        "model": "equipo.equipo",
+        "pk": 2,
+        "fields": {
+            "codigo": "EQ002",
+            "nombre": "Proyector Epson",
+            "id_categoria": 2,
+            "descripcion": "Proyector para presentaciones",
+            "estado": false
+        }
+    },
+    {
+        "model": "equipo.equipo",
+        "pk": 3,
+        "fields": {
+            "codigo": "EQ003",
+            "nombre": "Mouse Logitech",
+            "id_categoria": 3,
+            "descripcion": "Mouse óptico USB",
+            "estado": true
+        }
+    },
+    {
+        "model": "equipo.equipo",
+        "pk": 4,
+        "fields": {
+            "codigo": "EQ004",
+            "nombre": "Notebook Lenovo",
+            "id_categoria": 1,
+            "descripcion": "Notebook para uso institucional",
+            "estado": true
+        }
+    },
+    {
+        "model": "equipo.equipo",
+        "pk": 5,
+        "fields": {
+            "codigo": "EQ005",
+            "nombre": "Parlante JBL",
+            "id_categoria": 2,
+            "descripcion": "Parlante portátil",
+            "estado": true
+        }
+    }
+]

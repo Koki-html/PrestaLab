@@ -1,0 +1,29 @@
+[
+    {
+        "model": "categoria.categoria",
+        "pk": 1,
+        "fields": {
+            "nombre": "Computación",
+            "descripcion": "Equipos informáticos y periféricos",
+            "estado": true
+        }
+    },
+    {
+        "model": "categoria.categoria",
+        "pk": 2,
+        "fields": {
+            "nombre": "Audiovisual",
+            "descripcion": "Equipos de audio y video",
+            "estado": true
+        }
+    },
+    {
+        "model": "categoria.categoria",
+        "pk": 3,
+        "fields": {
+            "nombre": "Accesorios",
+            "descripcion": "Accesorios tecnológicos",
+            "estado": true
+        }
+    }
+]
